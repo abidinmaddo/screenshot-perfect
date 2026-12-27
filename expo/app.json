@@ -1,17 +1,21 @@
 {
   "expo": {
-    "name": "Untitled",
+    "name": "Toko Angka Kecil",
     "slug": "p0fc1c98285844617a8a14cb3501af628",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
     "scheme": "p0fc1c98285844617a8a14cb3501af628",
-    "platforms": ["ios", "android", "web"],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
     "ios": {
       "supportsTablet": false,
       "requireFullScreen": true,
-      "bundleIdentifier": "app.p0fc1c98285844617a8a14cb3501af628"
+      "bundleIdentifier": "com.plasodig.toanke"
     },
     "web": {
       "bundler": "metro",
@@ -27,7 +31,18 @@
       "expo-font"
     ],
     "android": {
-      "package": "app.p0fc1c98285844617a8a14cb3501af628"
+      "package": "com.plasodig.toanke",
+      "blockedPermissions": [
+        "com.google.android.gms.permission.AD_ID",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.READ_CONTACTS",
+        "android.permission.WRITE_CONTACTS",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ]
     }
   }
 }

@@ -7,7 +7,7 @@ const { hairlineWidth } = require("nativewind/theme");
 const semantic = (name: string) => `rgb(var(--${name}) / <alpha-value>)`;
 
 export default {
-  content: ["./app/**/*.{js,jsx,ts,tsx}", "./components/**/*.{js,jsx,ts,tsx}", "./lib/**/*.{js,jsx,ts,tsx}"],
+  content: ["./app/**/*.{js,jsx,ts,tsx}", "./components/**/*.{js,jsx,ts,tsx}", "./lib/**/*.{js,jsx,ts,tsx}", "./features/**/*.{js,jsx,ts,tsx}"],
   // Must stay "class": with the default "media", NativeWind's web startup colorScheme.set throws → blank screen.
   // Switch schemes with colorScheme.set from nativewind; never change this flag.
   darkMode: "class",
@@ -24,6 +24,13 @@ export default {
         destructive: { DEFAULT: semantic("destructive"), foreground: semantic("destructive-foreground") },
         border: semantic("border"),
         input: semantic("input"),
+        star: semantic("star"),
+      },
+      // Baloo 2: satu keluarga huruf, tiga ketebalan (dimuat di app/_layout.tsx).
+      fontFamily: {
+        angka: ["Baloo2_800ExtraBold"],
+        judul: ["Baloo2_700Bold"],
+        teks: ["Baloo2_600SemiBold"],
       },
       // Spacing steps (Space and rhythm): gap-item, px-margin, mt-group, pt-pause, …; mirrored as `space` in lib/theme.ts.
       spacing: { inline: "4px", stack: "8px", item: "12px", inset: "16px", margin: "20px", group: "32px", pause: "48px", hero: "96px" },
