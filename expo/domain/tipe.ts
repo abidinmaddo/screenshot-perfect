@@ -5,6 +5,19 @@ export type JenisLevel = "ambil" | "cocokkan" | "bandingkan" | "urutkan" | "bonu
 export interface Barang {
   id: string;
   nama: string;
+  kawasanId: string;
+}
+
+export interface Karakter {
+  id: string;
+  nama: string;
+  /** Peran singkat, misalnya "kelinci penjual sayur". */
+  peran: string;
+  /** Sapaan singkat yang dibacakan. */
+  sapaan: string;
+  kawasanId: string;
+  /** Karakter bawaan selalu terbuka; yang lain dibuka orang tua lewat pembelian sekali. */
+  bawaan: boolean;
 }
 
 export interface Level {
@@ -26,6 +39,8 @@ export interface Kawasan {
   nama: string;
   angkaMin: number;
   angkaMaks: number;
+  /** Karakter bawaan yang menjaga toko ini. */
+  tuanRumah: string;
   level: Level[];
 }
 

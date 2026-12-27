@@ -1,0 +1,162 @@
+[
+  {
+    "id": "kiko",
+    "nama": "Kiko",
+    "peran": "kelinci penjual sayur",
+    "sapaan": "Halo! Aku Kiko, penjual sayur.",
+    "kawasanId": "pasar-pagi",
+    "bawaan": true
+  },
+  {
+    "id": "bebe",
+    "nama": "Bebe",
+    "peran": "bebek penjual roti",
+    "sapaan": "Kwek! Aku Bebe, penjual roti.",
+    "kawasanId": "toko-roti",
+    "bawaan": true
+  },
+  {
+    "id": "momo",
+    "nama": "Momo",
+    "peran": "kucing penjaga mainan",
+    "sapaan": "Meong! Aku Momo, penjaga mainan.",
+    "kawasanId": "kedai-mainan",
+    "bawaan": true
+  },
+  {
+    "id": "tino",
+    "nama": "Tino",
+    "peran": "beruang penjual susu",
+    "sapaan": "Hai! Aku Tino, penjual susu.",
+    "kawasanId": "warung-susu",
+    "bawaan": true
+  },
+  {
+    "id": "lala",
+    "nama": "Lala",
+    "peran": "kura-kura penjaga toko",
+    "sapaan": "Halo, aku Lala, penjaga toko.",
+    "kawasanId": "pusat-kota",
+    "bawaan": true
+  },
+  {
+    "id": "rubi",
+    "nama": "Rubi",
+    "peran": "rubah pembeli",
+    "sapaan": "Hai! Aku Rubi, suka berbelanja.",
+    "kawasanId": "pasar-pagi",
+    "bawaan": false
+  },
+  {
+    "id": "tono",
+    "nama": "Tono",
+    "peran": "kambing petani",
+    "sapaan": "Mbek! Aku Tono, si petani.",
+    "kawasanId": "pasar-pagi",
+    "bawaan": false
+  },
+  {
+    "id": "cici",
+    "nama": "Cici",
+    "peran": "tupai pembawa keranjang",
+    "sapaan": "Hai! Aku Cici si tupai.",
+    "kawasanId": "pasar-pagi",
+    "bawaan": false
+  },
+  {
+    "id": "koko",
+    "nama": "Koko",
+    "peran": "panda koki kecil",
+    "sapaan": "Halo! Aku Koko, koki kecil.",
+    "kawasanId": "toko-roti",
+    "bawaan": false
+  },
+  {
+    "id": "dona",
+    "nama": "Dona",
+    "peran": "domba pembuat donat",
+    "sapaan": "Hai! Aku Dona, pembuat donat.",
+    "kawasanId": "toko-roti",
+    "bawaan": false
+  },
+  {
+    "id": "piko",
+    "nama": "Piko",
+    "peran": "pinguin pengantar kue",
+    "sapaan": "Halo! Aku Piko, pengantar kue.",
+    "kawasanId": "toko-roti",
+    "bawaan": false
+  },
+  {
+    "id": "posi",
+    "nama": "Posi",
+    "peran": "anjing tukang pos",
+    "sapaan": "Guk! Aku Posi, tukang pos.",
+    "kawasanId": "kedai-mainan",
+    "bawaan": false
+  },
+  {
+    "id": "gaga",
+    "nama": "Gaga",
+    "peran": "gajah pemain layang-layang",
+    "sapaan": "Hai! Aku Gaga, suka layang-layang.",
+    "kawasanId": "kedai-mainan",
+    "bawaan": false
+  },
+  {
+    "id": "nini",
+    "nama": "Nini",
+    "peran": "monyet pembuat boneka",
+    "sapaan": "Halo! Aku Nini, pembuat boneka.",
+    "kawasanId": "kedai-mainan",
+    "bawaan": false
+  },
+  {
+    "id": "susi",
+    "nama": "Susi",
+    "peran": "sapi pemerah susu",
+    "sapaan": "Moo! Aku Susi, pemerah susu.",
+    "kawasanId": "warung-susu",
+    "bawaan": false
+  },
+  {
+    "id": "ayu",
+    "nama": "Ayu",
+    "peran": "ayam petelur",
+    "sapaan": "Petok! Aku Ayu, punya banyak telur.",
+    "kawasanId": "warung-susu",
+    "bawaan": false
+  },
+  {
+    "id": "tiko",
+    "nama": "Tiko",
+    "peran": "tikus pencinta keju",
+    "sapaan": "Cit! Aku Tiko, suka keju.",
+    "kawasanId": "warung-susu",
+    "bawaan": false
+  },
+  {
+    "id": "otto",
+    "nama": "Kapten Otto",
+    "peran": "berang-berang kapten kapal dagang",
+    "sapaan": "Ahoi! Aku Kapten Otto.",
+    "kawasanId": "pusat-kota",
+    "bawaan": false
+  },
+  {
+    "id": "wali",
+    "nama": "Pak Wali",
+    "peran": "burung hantu wali kota",
+    "sapaan": "Halo, aku Pak Wali, wali kota.",
+    "kawasanId": "pusat-kota",
+    "bawaan": false
+  },
+  {
+    "id": "zizi",
+    "nama": "Zizi",
+    "peran": "jerapah pemusik",
+    "sapaan": "Hai! Aku Zizi, suka musik.",
+    "kawasanId": "pusat-kota",
+    "bawaan": false
+  }
+]

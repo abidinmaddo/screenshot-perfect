@@ -14,3 +14,15 @@ export function totalBintang(peta: PetaBintang): number {
 export function levelTerbuka(nomor: number, bintangSebelumnya: number | undefined): boolean {
   return nomor <= 1 || (bintangSebelumnya ?? 0) >= 1;
 }
+
+export function jumlahSelesai(levelIds: readonly string[], peta: PetaBintang): number {
+  return levelIds.filter((id) => (peta[id] ?? 0) >= 1).length;
+}
+
+/** Kawasan berikutnya terbuka setelah separuh level kawasan sebelumnya selesai. */
+export const SYARAT_KAWASAN = 6;
+
+/** Kawasan hanya dibuka lewat progres bermain, tidak pernah lewat pembelian. */
+export function kawasanTerbuka(nomor: number, selesaiDiSebelumnya: number): boolean {
+  return nomor <= 1 || selesaiDiSebelumnya >= SYARAT_KAWASAN;
+}

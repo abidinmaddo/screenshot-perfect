@@ -1,18 +1,112 @@
 [
-  {
-    "id": "pasar-pagi",
-    "nomor": 1,
-    "nama": "Pasar Pagi",
-    "angkaMin": 1,
-    "angkaMaks": 5,
-    "level": [
-      { "id": "1-1", "nomor": 1, "jenis": "ambil", "benih": 101, "jumlahTransaksi": 3, "barang": ["apel", "wortel", "pisang"] },
-      { "id": "1-2", "nomor": 2, "jenis": "cocokkan", "benih": 102, "jumlahTransaksi": 3, "barang": ["apel", "wortel", "pisang"] },
-      { "id": "1-3", "nomor": 3, "jenis": "bandingkan", "benih": 103, "jumlahTransaksi": 3, "barang": ["apel", "wortel", "pisang"] }
-    ]
-  },
-  { "id": "toko-roti", "nomor": 2, "nama": "Toko Roti", "angkaMin": 1, "angkaMaks": 10, "level": [] },
-  { "id": "kedai-mainan", "nomor": 3, "nama": "Kedai Mainan", "angkaMin": 1, "angkaMaks": 15, "level": [] },
-  { "id": "warung-susu", "nomor": 4, "nama": "Warung Susu", "angkaMin": 1, "angkaMaks": 20, "level": [] },
-  { "id": "pusat-kota", "nomor": 5, "nama": "Pusat Kota", "angkaMin": 1, "angkaMaks": 20, "level": [] }
+ {
+  "id": "pasar-pagi",
+  "nomor": 1,
+  "nama": "Pasar Pagi",
+  "angkaMin": 1,
+  "angkaMaks": 5,
+  "tuanRumah": "kiko",
+  "level": [
+   { "id": "1-1", "nomor": 1, "jenis": "ambil", "benih": 101, "jumlahTransaksi": 3, "barang": ["apel", "wortel", "pisang"] },
+   { "id": "1-2", "nomor": 2, "jenis": "cocokkan", "benih": 102, "jumlahTransaksi": 4, "barang": ["apel", "wortel", "pisang"] },
+   { "id": "1-3", "nomor": 3, "jenis": "bandingkan", "benih": 103, "jumlahTransaksi": 4, "barang": ["apel", "wortel", "pisang"] },
+   { "id": "1-4", "nomor": 4, "jenis": "bonus", "benih": 104, "jumlahTransaksi": 1, "barang": ["apel", "wortel", "pisang"] },
+   { "id": "1-5", "nomor": 5, "jenis": "urutkan", "benih": 105, "jumlahTransaksi": 3, "barang": ["apel", "wortel", "pisang"] },
+   { "id": "1-6", "nomor": 6, "jenis": "ambil", "benih": 106, "jumlahTransaksi": 3, "barang": ["apel", "wortel", "pisang"] },
+   { "id": "1-7", "nomor": 7, "jenis": "cocokkan", "benih": 107, "jumlahTransaksi": 4, "barang": ["apel", "wortel", "pisang"] },
+   { "id": "1-8", "nomor": 8, "jenis": "bonus", "benih": 108, "jumlahTransaksi": 1, "barang": ["apel", "wortel", "pisang"] },
+   { "id": "1-9", "nomor": 9, "jenis": "bandingkan", "benih": 109, "jumlahTransaksi": 4, "barang": ["apel", "wortel", "pisang"] },
+   { "id": "1-10", "nomor": 10, "jenis": "urutkan", "benih": 110, "jumlahTransaksi": 3, "barang": ["apel", "wortel", "pisang"] },
+   { "id": "1-11", "nomor": 11, "jenis": "ambil", "benih": 111, "jumlahTransaksi": 3, "barang": ["apel", "wortel", "pisang"] },
+   { "id": "1-12", "nomor": 12, "jenis": "bos", "benih": 112, "jumlahTransaksi": 5, "barang": ["apel", "wortel", "pisang"] }
+  ]
+ },
+ {
+  "id": "toko-roti",
+  "nomor": 2,
+  "nama": "Toko Roti",
+  "angkaMin": 1,
+  "angkaMaks": 10,
+  "tuanRumah": "bebe",
+  "level": [
+   { "id": "2-1", "nomor": 1, "jenis": "ambil", "benih": 201, "jumlahTransaksi": 3, "barang": ["roti", "kue", "donat"] },
+   { "id": "2-2", "nomor": 2, "jenis": "cocokkan", "benih": 202, "jumlahTransaksi": 4, "barang": ["roti", "kue", "donat"] },
+   { "id": "2-3", "nomor": 3, "jenis": "bandingkan", "benih": 203, "jumlahTransaksi": 4, "barang": ["roti", "kue", "donat"] },
+   { "id": "2-4", "nomor": 4, "jenis": "bonus", "benih": 204, "jumlahTransaksi": 1, "barang": ["roti", "kue", "donat"] },
+   { "id": "2-5", "nomor": 5, "jenis": "urutkan", "benih": 205, "jumlahTransaksi": 3, "barang": ["roti", "kue", "donat"] },
+   { "id": "2-6", "nomor": 6, "jenis": "ambil", "benih": 206, "jumlahTransaksi": 3, "barang": ["roti", "kue", "donat"] },
+   { "id": "2-7", "nomor": 7, "jenis": "cocokkan", "benih": 207, "jumlahTransaksi": 4, "barang": ["roti", "kue", "donat"] },
+   { "id": "2-8", "nomor": 8, "jenis": "bonus", "benih": 208, "jumlahTransaksi": 1, "barang": ["roti", "kue", "donat"] },
+   { "id": "2-9", "nomor": 9, "jenis": "bandingkan", "benih": 209, "jumlahTransaksi": 4, "barang": ["roti", "kue", "donat"] },
+   { "id": "2-10", "nomor": 10, "jenis": "urutkan", "benih": 210, "jumlahTransaksi": 3, "barang": ["roti", "kue", "donat"] },
+   { "id": "2-11", "nomor": 11, "jenis": "ambil", "benih": 211, "jumlahTransaksi": 3, "barang": ["roti", "kue", "donat"] },
+   { "id": "2-12", "nomor": 12, "jenis": "bos", "benih": 212, "jumlahTransaksi": 5, "barang": ["roti", "kue", "donat"] }
+  ]
+ },
+ {
+  "id": "kedai-mainan",
+  "nomor": 3,
+  "nama": "Kedai Mainan",
+  "angkaMin": 1,
+  "angkaMaks": 15,
+  "tuanRumah": "momo",
+  "level": [
+   { "id": "3-1", "nomor": 1, "jenis": "ambil", "benih": 301, "jumlahTransaksi": 3, "barang": ["bola", "boneka", "layang-layang"] },
+   { "id": "3-2", "nomor": 2, "jenis": "cocokkan", "benih": 302, "jumlahTransaksi": 4, "barang": ["bola", "boneka", "layang-layang"] },
+   { "id": "3-3", "nomor": 3, "jenis": "bandingkan", "benih": 303, "jumlahTransaksi": 4, "barang": ["bola", "boneka", "layang-layang"] },
+   { "id": "3-4", "nomor": 4, "jenis": "bonus", "benih": 304, "jumlahTransaksi": 1, "barang": ["bola", "boneka", "layang-layang"] },
+   { "id": "3-5", "nomor": 5, "jenis": "urutkan", "benih": 305, "jumlahTransaksi": 3, "barang": ["bola", "boneka", "layang-layang"] },
+   { "id": "3-6", "nomor": 6, "jenis": "ambil", "benih": 306, "jumlahTransaksi": 3, "barang": ["bola", "boneka", "layang-layang"] },
+   { "id": "3-7", "nomor": 7, "jenis": "cocokkan", "benih": 307, "jumlahTransaksi": 4, "barang": ["bola", "boneka", "layang-layang"] },
+   { "id": "3-8", "nomor": 8, "jenis": "bonus", "benih": 308, "jumlahTransaksi": 1, "barang": ["bola", "boneka", "layang-layang"] },
+   { "id": "3-9", "nomor": 9, "jenis": "bandingkan", "benih": 309, "jumlahTransaksi": 4, "barang": ["bola", "boneka", "layang-layang"] },
+   { "id": "3-10", "nomor": 10, "jenis": "urutkan", "benih": 310, "jumlahTransaksi": 3, "barang": ["bola", "boneka", "layang-layang"] },
+   { "id": "3-11", "nomor": 11, "jenis": "ambil", "benih": 311, "jumlahTransaksi": 3, "barang": ["bola", "boneka", "layang-layang"] },
+   { "id": "3-12", "nomor": 12, "jenis": "bos", "benih": 312, "jumlahTransaksi": 5, "barang": ["bola", "boneka", "layang-layang"] }
+  ]
+ },
+ {
+  "id": "warung-susu",
+  "nomor": 4,
+  "nama": "Warung Susu",
+  "angkaMin": 1,
+  "angkaMaks": 20,
+  "tuanRumah": "tino",
+  "level": [
+   { "id": "4-1", "nomor": 1, "jenis": "ambil", "benih": 401, "jumlahTransaksi": 3, "barang": ["susu", "telur", "keju"] },
+   { "id": "4-2", "nomor": 2, "jenis": "cocokkan", "benih": 402, "jumlahTransaksi": 4, "barang": ["susu", "telur", "keju"] },
+   { "id": "4-3", "nomor": 3, "jenis": "bandingkan", "benih": 403, "jumlahTransaksi": 4, "barang": ["susu", "telur", "keju"] },
+   { "id": "4-4", "nomor": 4, "jenis": "bonus", "benih": 404, "jumlahTransaksi": 1, "barang": ["susu", "telur", "keju"] },
+   { "id": "4-5", "nomor": 5, "jenis": "urutkan", "benih": 405, "jumlahTransaksi": 3, "barang": ["susu", "telur", "keju"] },
+   { "id": "4-6", "nomor": 6, "jenis": "ambil", "benih": 406, "jumlahTransaksi": 3, "barang": ["susu", "telur", "keju"] },
+   { "id": "4-7", "nomor": 7, "jenis": "cocokkan", "benih": 407, "jumlahTransaksi": 4, "barang": ["susu", "telur", "keju"] },
+   { "id": "4-8", "nomor": 8, "jenis": "bonus", "benih": 408, "jumlahTransaksi": 1, "barang": ["susu", "telur", "keju"] },
+   { "id": "4-9", "nomor": 9, "jenis": "bandingkan", "benih": 409, "jumlahTransaksi": 4, "barang": ["susu", "telur", "keju"] },
+   { "id": "4-10", "nomor": 10, "jenis": "urutkan", "benih": 410, "jumlahTransaksi": 3, "barang": ["susu", "telur", "keju"] },
+   { "id": "4-11", "nomor": 11, "jenis": "ambil", "benih": 411, "jumlahTransaksi": 3, "barang": ["susu", "telur", "keju"] },
+   { "id": "4-12", "nomor": 12, "jenis": "bos", "benih": 412, "jumlahTransaksi": 5, "barang": ["susu", "telur", "keju"] }
+  ]
+ },
+ {
+  "id": "pusat-kota",
+  "nomor": 5,
+  "nama": "Pusat Kota",
+  "angkaMin": 1,
+  "angkaMaks": 20,
+  "tuanRumah": "lala",
+  "level": [
+   { "id": "5-1", "nomor": 1, "jenis": "ambil", "benih": 501, "jumlahTransaksi": 3, "barang": ["apel", "wortel", "pisang", "roti", "kue", "donat", "bola", "boneka", "layang-layang", "susu", "telur", "keju"] },
+   { "id": "5-2", "nomor": 2, "jenis": "cocokkan", "benih": 502, "jumlahTransaksi": 4, "barang": ["apel", "wortel", "pisang", "roti", "kue", "donat", "bola", "boneka", "layang-layang", "susu", "telur", "keju"] },
+   { "id": "5-3", "nomor": 3, "jenis": "bandingkan", "benih": 503, "jumlahTransaksi": 4, "barang": ["apel", "wortel", "pisang", "roti", "kue", "donat", "bola", "boneka", "layang-layang", "susu", "telur", "keju"] },
+   { "id": "5-4", "nomor": 4, "jenis": "bonus", "benih": 504, "jumlahTransaksi": 1, "barang": ["apel", "wortel", "pisang", "roti", "kue", "donat", "bola", "boneka", "layang-layang", "susu", "telur", "keju"] },
+   { "id": "5-5", "nomor": 5, "jenis": "urutkan", "benih": 505, "jumlahTransaksi": 3, "barang": ["apel", "wortel", "pisang", "roti", "kue", "donat", "bola", "boneka", "layang-layang", "susu", "telur", "keju"] },
+   { "id": "5-6", "nomor": 6, "jenis": "ambil", "benih": 506, "jumlahTransaksi": 3, "barang": ["apel", "wortel", "pisang", "roti", "kue", "donat", "bola", "boneka", "layang-layang", "susu", "telur", "keju"] },
+   { "id": "5-7", "nomor": 7, "jenis": "cocokkan", "benih": 507, "jumlahTransaksi": 4, "barang": ["apel", "wortel", "pisang", "roti", "kue", "donat", "bola", "boneka", "layang-layang", "susu", "telur", "keju"] },
+   { "id": "5-8", "nomor": 8, "jenis": "bonus", "benih": 508, "jumlahTransaksi": 1, "barang": ["apel", "wortel", "pisang", "roti", "kue", "donat", "bola", "boneka", "layang-layang", "susu", "telur", "keju"] },
+   { "id": "5-9", "nomor": 9, "jenis": "bandingkan", "benih": 509, "jumlahTransaksi": 4, "barang": ["apel", "wortel", "pisang", "roti", "kue", "donat", "bola", "boneka", "layang-layang", "susu", "telur", "keju"] },
+   { "id": "5-10", "nomor": 10, "jenis": "urutkan", "benih": 510, "jumlahTransaksi": 3, "barang": ["apel", "wortel", "pisang", "roti", "kue", "donat", "bola", "boneka", "layang-layang", "susu", "telur", "keju"] },
+   { "id": "5-11", "nomor": 11, "jenis": "ambil", "benih": 511, "jumlahTransaksi": 3, "barang": ["apel", "wortel", "pisang", "roti", "kue", "donat", "bola", "boneka", "layang-layang", "susu", "telur", "keju"] },
+   { "id": "5-12", "nomor": 12, "jenis": "bos", "benih": 512, "jumlahTransaksi": 5, "barang": ["apel", "wortel", "pisang", "roti", "kue", "donat", "bola", "boneka", "layang-layang", "susu", "telur", "keju"] }
+  ]
+ }
 ]

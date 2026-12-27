@@ -1,5 +1,62 @@
 [
-  { "id": "apel", "nama": "apel" },
-  { "id": "wortel", "nama": "wortel" },
-  { "id": "pisang", "nama": "pisang" }
+  {
+    "id": "apel",
+    "nama": "apel",
+    "kawasanId": "pasar-pagi"
+  },
+  {
+    "id": "wortel",
+    "nama": "wortel",
+    "kawasanId": "pasar-pagi"
+  },
+  {
+    "id": "pisang",
+    "nama": "pisang",
+    "kawasanId": "pasar-pagi"
+  },
+  {
+    "id": "roti",
+    "nama": "roti",
+    "kawasanId": "toko-roti"
+  },
+  {
+    "id": "kue",
+    "nama": "kue",
+    "kawasanId": "toko-roti"
+  },
+  {
+    "id": "donat",
+    "nama": "donat",
+    "kawasanId": "toko-roti"
+  },
+  {
+    "id": "bola",
+    "nama": "bola",
+    "kawasanId": "kedai-mainan"
+  },
+  {
+    "id": "boneka",
+    "nama": "boneka",
+    "kawasanId": "kedai-mainan"
+  },
+  {
+    "id": "layang-layang",
+    "nama": "layang-layang",
+    "kawasanId": "kedai-mainan"
+  },
+  {
+    "id": "susu",
+    "nama": "botol susu",
+    "kawasanId": "warung-susu"
+  },
+  {
+    "id": "telur",
+    "nama": "telur",
+    "kawasanId": "warung-susu"
+  },
+  {
+    "id": "keju",
+    "nama": "keju",
+    "kawasanId": "warung-susu"
+  }
 ]
