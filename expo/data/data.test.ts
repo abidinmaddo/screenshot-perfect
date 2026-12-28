@@ -14,9 +14,9 @@ describe("konten JSON", () => {
       "Pusat Kota",
     ]);
   });
-  test("Pasar Pagi punya 3 level dengan rentang angka 1–5", () => {
+  test("Pasar Pagi punya 12 level dengan rentang angka 1–5", () => {
     const pasar = ambilKawasan("pasar-pagi");
-    expect(pasar?.level).toHaveLength(3);
+    expect(pasar?.level).toHaveLength(12);
     for (const level of pasar?.level ?? []) {
       expect(level.angkaMin).toBe(1);
       expect(level.angkaMaks).toBe(5);

@@ -85,7 +85,7 @@ export default function LayarKawasan() {
 
         {belumAda.length > 0 ? (
           <Text className="px-margin pt-group text-center font-teks text-[20px] leading-[28px] text-muted-foreground">
-            Level {belumAda.join(" dan ")} segera hadir.
+            Level lainnya segera hadir.
           </Text>
         ) : null}
       </ScrollView>

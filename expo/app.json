@@ -28,9 +28,7 @@
       "expo-status-bar",
       "expo-web-browser",
       "expo-image",
-      "expo-font",
-      "expo-audio",
-      "expo-iap"
+      "expo-font"
     ],
     "android": {
       "package": "com.plasodig.toanke",
